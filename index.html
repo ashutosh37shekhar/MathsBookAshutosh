@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Set Theory Interactive eBook</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="ebook-container">
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+        
+        <div class="page-counter">
+            <span id="currentPage">1</span> / <span id="totalPages">25</span>
+        </div>
+
+        <div class="book" id="book">
+            <!-- Page 1: Introduction to Sets -->
+            <div class="page active" data-page="1">
+                <div class="page-content">
+                    <div class="intro-animation">
+                        <h1 class="title">Set Theory</h1>
+                        <div class="subtitle">Interactive eBook</div>
+                        <div class="floating-symbols">
+                            <span class="symbol">∪</span>
+                            <span class="symbol">∩</span>
+                            <span class="symbol">⊆</span>
+                            <span class="symbol">∈</span>
+                            <span class="symbol">∅</span>
+                        </div>
+                        <p class="welcome-text">Welcome to the fascinating world of Set Theory!</p>
+                        <div class="click-hint">Click the right side to continue →</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page 2: Introduction to Sets -->
+            <div class="page" data-page="2">
+                <div class="page-content">
+                    <h2>Introduction to Sets</h2>
+                    <div class="content">
+                        <p><strong>What is a Set?</strong></p>
+                        <p>A set is a well-defined collection of distinct objects or elements. These objects can be anything: numbers, letters, people, etc.</p>
+                        
+                        <div class="example-box">
+                            <h4>Examples:</h4>
+                            <ul>
+                                <li>A = {1, 2, 3, 4, 5} - Set of first five natural numbers</li>
+                                <li>B = {red, blue, green} - Set of colors</li>
+                                <li>C = {a, e, i, o, u} - Set of vowels</li>
+                            </ul>
+                        </div>
+
+                        <p><strong>Key Properties:</strong></p>
+                        <ul>
+                            <li>Elements are unique (no repetition)</li>
+                            <li>Order doesn't matter</li>
+                            <li>Well-defined collection</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page 3: Representation Methods -->
+            <div class="page" data-page="3">
+                <div class="page-content">
+                    <h2>Representation: Roster & Set-builder</h2>
+                    <div class="content">
+                        <div class="method">
+                            <h4>1. Roster Method (Tabular Form)</h4>
+                            <p>List all elements separated by commas within curly braces.</p>
+                            <div class="example-box">
+                                <p>A = {2, 4, 6, 8, 10}</p>
+                                <p>B = {Monday, Tuesday, Wednesday, Thursday, Friday}</p>
+                            </div>
+                        </div>
+
+                        <div class="method">
+                            <h4>2. Set-builder Method (Rule Method)</h4>
+                            <p>Define the set using a rule or condition.</p>
+                            <div class="example-box">
+                                <p>A = {x | x is an even number, 1 &lt; x &lt; 11}</p>
+                                <p>B = {x | x is a weekday}</p>
+                            </div>
+                        </div>
+
+                        <p><strong>Note:</strong> Both methods represent the same sets as shown in the examples above!</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page 4: Types of Sets -->
+            <div class="page" data-page="4">
+                <div class="page-content">
+                    <h2>Types of Sets</h2>
+                    <div class="content">
+                        <div class="types-grid">
+                            <div class="type-card">
+                                <h4>Empty Set (∅)</h4>
+                                <p>A set with no elements</p>
+                                <p>∅ = { } or ∅</p>
+                            </div>
+
+                            <div class="type-card">
+                                <h4>Singleton Set</h4>
+                                <p>A set with exactly one element</p>
+                                <p>A = {5}</p>
+                            </div>
+
+                            <div class="type-card">
+                                <h4>Finite Set</h4>
+                                <p>A set with countable elements</p>
+                                <p>B = {1, 2, 3, 4, 5}</p>
+                            </div>
+
+                            <div class="type-card">
+                                <h4>Infinite Set</h4>
+                                <p>A set with uncountable elements</p>
+                                <p>ℕ = {1, 2, 3, 4, ...}</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page 5: Finite and Infinite Sets -->
+            <div class="page" data-page="5">
+                <div class="page-content">
+                    <h2>Finite and Infinite Sets</h2>
+                    <div class="content">
+                        <div class="concept">
+                            <h4>Finite Sets</h4>
+                            <p>Sets that have a definite number of elements that can be counted.</p>
+                            <div class="example-box">
+                                <p>A = {1, 2, 3, 4, 5} → |A| = 5</p>
+                                <p>B = {vowels in English} = {a, e, i, o, u} → |B| = 5</p>
+                                <p>C = {days in a week} → |C| = 7</p>
+                            </div>
+                        </div>
+
+                        <div class="concept">
+                            <h4>Infinite Sets</h4>
+                            <p>Sets that have unlimited or uncountable number of elements.</p>
+                            <div class="example-box">
+                                <p>ℕ = {1, 2, 3, 4, ...} (Natural numbers)</p>
+                                <p>ℤ = {..., -2, -1, 0, 1, 2, ...} (Integers)</p>
+                                <p>ℝ = All real numbers</p>
+                            </div>
+                        </div>
+
+                        <p><strong>Note:</strong> |A| denotes the cardinality (number of elements) of set A.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page 6: Subsets and Supersets -->
+            <div class="page" data-page="6">
+                <div class="page-content">
+                    <h2>Subsets and Supersets</h2>
+                    <div class="content">
+                        <div class="concept">
+                            <h4>Subset (⊆)</h4>
+                            <p>Set A is a subset of set B if every element of A is also in B.</p>
+                            <div class="notation">A ⊆ B</div>
+                        </div>
+
+                        <div class="example-box">
+                            <p>Let A = {1, 2} and B = {1, 2, 3, 4}</p>
+                            <p>Since all elements of A are in B: A ⊆ B</p>
+                        </div>
+
+                        <div class="concept">
+                            <h4>Proper Subset (⊂)</h4>
+                            <p>A is a proper subset of B if A ⊆ B and A ≠ B</p>
+                            <div class="notation">A ⊂ B</div>
+                        </div>
+
+                        <div class="concept">
+                            <h4>Superset (⊇)</h4>
+                            <p>If A ⊆ B, then B is a superset of A</p>
+                            <div class="notation">B ⊇ A</div>
+                        </div>
+
+                        <p><strong>Important:</strong> Every set is a subset of itself, and the empty set is a subset of every set.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page 7: Power Sets -->
+            <div class="page" data-page="7">
+                <div class="page-content">
+                    <h2>Power Sets</h2>
+                    <div class="content">
+                        <div class="concept">
+                            <h4>Definition</h4>
+                            <p>The power set of a set A is the set of all subsets of A, including the empty set and A itself.</p>
+                            <div class="notation">P(A) or 2^A</div>
+                        </div>
+
+                        <div class="example-box">
+                            <h4>Example:</h4>
+                            <p>If A = {1, 2}, then:</p>
+                            <p>P(A) = {∅, {1}, {2}, {1, 2}}</p>
+                            <p>|P(A)| = 4 = 2²</p>
+                        </div>
+
+                        <div class="concept">
+                            <h4>Formula</h4>
+                            <p>If |A| = n, then |P(A)| = 2ⁿ</p>
+                        </div>
+
+                        <div class="example-box">
+                            <h4>Another Example:</h4>
+                            <p>If B = {a, b, c}, then:</p>
+                            <p>P(B) = {∅, {a}, {b}, {c}, {a,b}, {a,c}, {b,c}, {a,b,c}}</p>
+                            <p>|P(B)| = 8 = 2³</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page 8: Universal Set -->
+            <div class="page" data-page="8">
+                <div class="page-content">
+                    <h2>Universal Set</h2>
+                    <div class="content">
+                        <div class="concept">
+                            <h4>Definition</h4>
+                            <p>The universal set (U) is the set that contains all elements under consideration for a particular discussion or problem.</p>
+                        </div>
+
+                        <div class="example-box">
+                            <h4>Examples:</h4>
+                            <ul>
+                                <li>When studying natural numbers: U = ℕ = {1, 2, 3, 4, ...}</li>
+                                <li>When studying letters: U = {a, b, c, ..., z}</li>
+                                <li>When studying students in a class: U = {all students in the class}</li>
+                            </ul>
+                        </div>
+
+                        <div class="concept">
+                            <h4>Properties</h4>
+                            <ul>
+                                <li>Every set under consideration is a subset of U</li>
+                                <li>U ∪ A = U for any set A</li>
+                                <li>U ∩ A = A for any set A</li>
+                                <li>The complement of U is the empty set: U' = ∅</li>
+                            </ul>
+                        </div>
+
+                        <p><strong>Note:</strong> The universal set varies depending on the context of the problem.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page 9: Venn Diagrams -->
+            <div class="page" data-page="9">
+                <div class="page-content">
+                    <h2>Venn Diagrams</h2>
+                    <div class="content">
+                        <div class="concept">
+                            <h4>What are Venn Diagrams?</h4>
+                            <p>Visual representations of sets using circles or other shapes to show relationships between different sets.</p>
+                        </div>
+
+                        <div class="venn-examples">
+                            <div class="venn-example">
+                                <h4>Single Set</h4>
+                                <div class="venn-single">
+                                    <div class="circle">A</div>
+                                </div>
+                                <p>Circle represents set A within universal set U</p>
+                            </div>
+
+                            <div class="venn-example">
+                                <h4>Two Sets</h4>
+                                <div class="venn-double">
+                                    <div class="circle-left">A</div>
+                                    <div class="circle-right">B</div>
+                                </div>
+                                <p>Shows relationship between sets A and B</p>
+                            </div>
+                        </div>
+
+                        <div class="concept">
+                            <h4>Uses</h4>
+                            <ul>
+                                <li>Visualize set operations</li>
+                                <li>Solve logical problems</li>
+                                <li>Understand relationships between groups</li>
+                                <li>Analyze data overlaps</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page 10: Union of Sets -->
+            <div class="page" data-page="10">
+                <div class="page-content">
+                    <h2>Union of Sets</h2>
+                    <div class="content">
+                        <div class="concept">
+                            <h4>Definition</h4>
+                            <p>The union of two sets A and B is the set of all elements that are in A, or in B, or in both.</p>
+                            <div class="notation">A ∪ B = {x | x ∈ A or x ∈ B}</div>
+                        </div>
+
+                        <div class="example-box">
+                            <h4>Example:</h4>
+                            <p>A = {1, 2, 3, 4}</p>
+                            <p>B = {3, 4, 5, 6}</p>
+                            <p>A ∪ B = {1, 2, 3, 4, 5, 6}</p>
+                        </div>
+
+                        <div class="venn-union">
+                            <div class="union-diagram">
+                                <div class="circle-a">A</div>
+                                <div class="circle-b">B</div>
+                                <div class="union-label">A ∪ B</div>
+                            </div>
+                        </div>
+
+                        <div class="concept">
+                            <h4>Properties</h4>
+                            <ul>
+                                <li>Commutative: A ∪ B = B ∪ A</li>
+                                <li>Associative: (A ∪ B) ∪ C = A ∪ (B ∪ C)</li>
+                                <li>Identity: A ∪ ∅ = A</li>
+                                <li>Idempotent: A ∪ A = A</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page 11: Intersection of Sets -->
+            <div class="page" data-page="11">
+                <div class="page-content">
+                    <h2>Intersection of Sets</h2>
+                    <div class="content">
+                        <div class="concept">
+                            <h4>Definition</h4>
+                            <p>The intersection of two sets A and B is the set of all elements that are common to both A and B.</p>
+                            <div class="notation">A ∩ B = {x | x ∈ A and x ∈ B}</div>
+                        </div>
+
+                        <div class="example-box">
+                            <h4>Example:</h4>
+                            <p>A = {1, 2, 3, 4}</p>
+                            <p>B = {3, 4, 5, 6}</p>
+                            <p>A ∩ B = {3, 4}</p>
+                        </div>
+
+                        <div class="venn-intersection">
+                            <div class="intersection-diagram">
+                                <div class="circle-a">A</div>
+                                <div class="circle-b">B</div>
+                                <div class="intersection-area"></div>
+                                <div class="intersection-label">A ∩ B</div>
+                            </div>
+                        </div>
+
+                        <div class="concept">
+                            <h4>Properties</h4>
+                            <ul>
+                                <li>Commutative: A ∩ B = B ∩ A</li>
+                                <li>Associative: (A ∩ B) ∩ C = A ∩ (B ∩ C)</li>
+                                <li>Identity: A ∩ U = A</li>
+                                <li>Idempotent: A ∩ A = A</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page 12: Complement of Sets -->
+            <div class="page" data-page="12">
+                <div class="page-content">
+                    <h2>Complement of Sets</h2>
+                    <div class="content">
+                        <div class="concept">
+                            <h4>Definition</h4>
+                            <p>The complement of a set A is the set of all elements in the universal set U that are not in A.</p>
+                            <div class="notation">A' = A^c = {x | x ∈ U and x ∉ A}</div>
+                        </div>
+
+                        <div class="example-box">
+                            <h4>Example:</h4>
+                            <p>U = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}</p>
+                            <p>A = {2, 4, 6, 8, 10}</p>
+                            <p>A' = {1, 3, 5, 7, 9}</p>
+                        </div>
+
+                        <div class="venn-complement">
+                            <div class="complement-diagram">
+                                <div class="universal-set">U</div>
+                                <div class="set-a">A</div>
+                                <div class="complement-area">A'</div>
+                            </div>
+                        </div>
+
+                        <div class="concept">
+                            <h4>Properties</h4>
+                            <ul>
+                                <li>Double complement: (A')' = A</li>
+                                <li>Universal complement: U' = ∅</li>
+                                <li>Empty set complement: ∅' = U</li>
+                                <li>De Morgan's Laws: (A ∪ B)' = A' ∩ B'</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page 13: Difference of Sets -->
+            <div class="page" data-page="13">
+                <div class="page-content">
+                    <h2>Difference of Sets</h2>
+                    <div class="content">
+                        <div class="concept">
+                            <h4>Definition</h4>
+                            <p>The difference of two sets A and B is the set of elements that are in A but not in B.</p>
+                            <div class="notation">A - B = A \ B = {x | x ∈ A and x ∉ B}</div>
+                        </div>
+
+                        <div class="example-box">
+                            <h4>Example:</h4>
+                            <p>A = {1, 2, 3, 4, 5}</p>
+                            <p>B = {3, 4, 5, 6, 7}</p>
+                            <p>A - B = {1, 2}</p>
+                            <p>B - A = {6, 7}</p>
+                        </div>
+
+                        <div class="venn-difference">
+                            <div class="difference-diagram">
+                                <div class="circle-a">A</div>
+                                <div class="circle-b">B</div>
+                                <div class="difference-area">A - B</div>
+                            </div>
+                        </div>
+
+                        <div class="concept">
+                            <h4>Properties</h4>
+                            <ul>
+                                <li>Not commutative: A - B ≠ B - A (generally)</li>
+                                <li>A - ∅ = A</li>
+                                <li>∅ - A = ∅</li>
+                                <li>A - A = ∅</li>
+                                <li>A - B = A ∩ B'</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page 14: Symmetric Difference -->
+            <div class="page" data-page="14">
+                <div class="page-content">
+                    <h2>Symmetric Difference</h2>
+                    <div class="content">
+                        <div class="concept">
+                            <h4>Definition</h4>
+                            <p>The symmetric difference of two sets A and B is the set of elements that are in either A or B, but not in both.</p>
+                            <div class="notation">A △ B = (A - B) ∪ (B - A) = (A ∪ B) - (A ∩ B)</div>
+                        </div>
+
+                        <div class="example-box">
+                            <h4>Example:</h4>
+                            <p>A = {1, 2, 3, 4}</p>
+                            <p>B = {3, 4, 5, 6}</p>
+                            <p>A △ B = {1, 2, 5, 6}</p>
+                        </div>
+
+                        <div class="venn-symmetric">
+                            <div class="symmetric-diagram">
+                                <div class="circle-a">A</div>
+                                <div class="circle-b">B</div>
+                                <div class="symmetric-area-left"></div>
+                                <div class="symmetric-area-right"></div>
+                                <div class="symmetric-label">A △ B</div>
+                            </div>
+                        </div>
+
+                        <div class="concept">
+                            <h4>Properties</h4>
+                            <ul>
+                                <li>Commutative: A △ B = B △ A</li>
+                                <li>Associative: (A △ B) △ C = A △ (B △ C)</li>
+                                <li>Identity: A △ ∅ = A</li>
+                                <li>Self-inverse: A △ A = ∅</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page 15: Equal vs Equivalent -->
+            <div class="page" data-page="15">
+                <div class="page-content">
+                    <h2>Equal vs Equivalent Sets</h2>
+                    <div class="content">
+                        <div class="comparison">
+                            <div class="equal-sets">
+                                <h4>Equal Sets</h4>
+                                <p>Two sets are equal if they contain exactly the same elements.</p>
+                                <div class="notation">A = B ⟺ (A ⊆ B and B ⊆ A)</div>
+                                
+                                <div class="example-box">
+                                    <h5>Examples:</h5>
+                                    <p>A = {1, 2, 3}</p>
+                                    <p>B = {3, 2, 1}</p>
+                                    <p>A = B (order doesn't matter)</p>
+                                </div>
+                            </div>
+
+                            <div class="equivalent-sets">
+                                <h4>Equivalent Sets</h4>
+                                <p>Two sets are equivalent if they have the same number of elements (same cardinality).</p>
+                                <div class="notation">A ~ B ⟺ |A| = |B|</div>
+                                
+                                <div class="example-box">
+                                    <h5>Examples:</h5>
+                                    <p>A = {1, 2, 3}</p>
+                                    <p>B = {a, b, c}</p>
+                                    <p>A ~ B (both have 3 elements)</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="key-points">
+                            <h4>Key Points:</h4>
+                            <ul>
+                                <li>All equal sets are equivalent</li>
+                                <li>Not all equivalent sets are equal</li>
+                                <li>Equal sets must have identical elements</li>
+                                <li>Equivalent sets only need the same count</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page 16: Disjoint Sets -->
+            <div class="page" data-page="16">
+                <div class="page-content">
+                    <h2>Disjoint Sets</h2>
+                    <div class="content">
+                        <div class="concept">
+                            <h4>Definition</h4>
+                            <p>Two sets are disjoint if they have no elements in common.</p>
+                            <div class="notation">A and B are disjoint ⟺ A ∩ B = ∅</div>
+                        </div>
+
+                        <div class="example-box">
+                            <h4>Examples:</h4>
+                            <p>A = {1, 2, 3}</p>
+                            <p>B = {4, 5, 6}</p>
+                            <p>A ∩ B = ∅ → A and B are disjoint</p>
+                            <br>
+                            <p>C = {even numbers}</p>
+                            <p>D = {odd numbers}</p>
+                            <p>C and D are disjoint</p>
+                        </div>
+
+                        <div class="venn-disjoint">
+                            <div class="disjoint-diagram">
+                                <div class="circle-a-separate">A</div>
+                                <div class="circle-b-separate">B</div>
+                                <div class="disjoint-label">Disjoint Sets</div>
+                            </div>
+                        </div>
+
+                        <div class="concept">
+                            <h4>Mutually Disjoint Sets</h4>
+                            <p>A collection of sets where each pair of distinct sets is disjoint.</p>
+                            <div class="example-box">
+                                <p>A₁ = {1, 2}, A₂ = {3, 4}, A₃ = {5, 6}</p>
+                                <p>These are mutually disjoint sets</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page 17: Cardinality -->
+            <div class="page" data-page="17">
+                <div class="page-content">
+                    <h2>Cardinality</h2>
+                    <div class="content">
+                        <div class="concept">
+                            <h4>Definition</h4>
+                            <p>The cardinality of a set is the number of elements in the set.</p>
+                            <div class="notation">|A| or n(A) or #A</div>
+                        </div>
+
+                        <div class="example-box">
+                            <h4>Examples:</h4>
+                            <p>A = {1, 2, 3, 4, 5} → |A| = 5</p>
+                            <p>B = {a, b, c} → |B| = 3</p>
+                            <p>∅ → |∅| = 0</p>
+                            <p>ℕ → |ℕ| = ∞ (infinite)</p>
+                        </div>
+
+                        <div class="concept">
+                            <h4>Cardinality Formulas</h4>
+                            <div class="formula-box">
+                                <p><strong>Union:</strong> |A ∪ B| = |A| + |B| - |A ∩ B|</p>
+                                <p><strong>Disjoint Union:</strong> |A ∪ B| = |A| + |B| (if A ∩ B = ∅)</p>
+                                <p><strong>Power Set:</strong> |P(A)| = 2^|A|</p>
+                                <p><strong>Cartesian Product:</strong> |A × B| = |A| × |B|</p>
+                            </div>
+                        </div>
+
+                        <div class="concept">
+                            <h4>Types by Cardinality</h4>
+                            <ul>
+                                <li><strong>Empty Set:</strong> |A| = 0</li>
+                                <li><strong>Finite Set:</strong> |A| = n (where n is a natural number)</li>
+                                <li><strong>Infinite Set:</strong> |A| = ∞</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page 18: Cartesian Product -->
+            <div class="page" data-page="18">
+                <div class="page-content">
+                    <h2>Cartesian Product</h2>
+                    <div class="content">
+                        <div class="concept">
+                            <h4>Definition</h4>
+                            <p>The Cartesian product of two sets A and B is the set of all ordered pairs (a, b) where a ∈ A and b ∈ B.</p>
+                            <div class="notation">A × B = {(a, b) | a ∈ A and b ∈ B}</div>
+                        </div>
+
+                        <div class="example-box">
+                            <h4>Example:</h4>
+                            <p>A = {1, 2}</p>
+                            <p>B = {x, y}</p>
+                            <p>A × B = {(1, x), (1, y), (2, x), (2, y)}</p>
+                            <p>B × A = {(x, 1), (x, 2), (y, 1), (y, 2)}</p>
+                        </div>
+
+                        <div class="cartesian-grid">
+                            <div class="grid-demo">
+                                <div class="grid-header">B</div>
+                                <div class="grid-items">
+                                    <div class="grid-cell">(1,x)</div>
+                                    <div class="grid-cell">(1,y)</div>
+                                    <div class="grid-cell">(2,x)</div>
+                                    <div class="grid-cell">(2,y)</div>
+                                </div>
+                                <div class="grid-footer">A</div>
+                            </div>
+                        </div>
+
+                        <div class="concept">
+                            <h4>Properties</h4>
+                            <ul>
+                                <li>Not commutative: A × B ≠ B × A (generally)</li>
+                                <li>|A × B| = |A| × |B|</li>
+                                <li>A × ∅ = ∅ × A = ∅</li>
+                                <li>Distributive over union: A × (B ∪ C) = (A × B) ∪ (A × C)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page 19: Properties of Set Operations -->
+            <div class="page" data-page="19">
+                <div class="page-content">
+                    <h2>Properties of Set Operations</h2>
+                    <div class="content">
+                        <div class="properties-grid">
+                            <div class="property">
+                                <h4>Commutative Laws</h4>
+                                <p>A ∪ B = B ∪ A</p>
+                                <p>A ∩ B = B ∩ A</p>
+                            </div>
+
+                            <div class="property">
+                                <h4>Associative Laws</h4>
+                                <p>(A ∪ B) ∪ C = A ∪ (B ∪ C)</p>
+                                <p>(A ∩ B) ∩ C = A ∩ (B ∩ C)</p>
+                            </div>
+
+                            <div class="property">
+                                <h4>Distributive Laws</h4>
+                                <p>A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C)</p>
+                                <p>A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C)</p>
+                            </div>
+
+                            <div class="property">
+                                <h4>Identity Laws</h4>
+                                <p>A ∪ ∅ = A</p>
+                                <p>A ∩ U = A</p>
+                            </div>
+
+                            <div class="property">
+                                <h4>Complement Laws</h4>
+                                <p>A ∪ A' = U</p>
+                                <p>A ∩ A' = ∅</p>
+                            </div>
+
+                            <div class="property">
+                                <h4>Idempotent Laws</h4>
+                                <p>A ∪ A = A</p>
+                                <p>A ∩ A = A</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page 20: Laws of Sets -->
+            <div class="page" data-page="20">
+                <div class="page-content">
+                    <h2>Laws of Sets</h2>
+                    <div class="content">
+                        <div class="laws-section">
+                            <h4>De Morgan's Laws</h4>
+                            <div class="law-box">
+                                <p>(A ∪ B)' = A' ∩ B'</p>
+                                <p>(A ∩ B)' = A' ∪ B'</p>
+                            </div>
+                        </div>
+
+                        <div class="laws-section">
+                            <h4>Absorption Laws</h4>
+                            <div class="law-box">
+                                <p>A ∪ (A ∩ B) = A</p>
+                                <p>A ∩ (A ∪ B) = A</p>
+                            </div>
+                        </div>
+
+                        <div class="laws-section">
+                            <h4>Domination Laws</h4>
+                            <div class="law-box">
+                                <p>A ∪ U = U</p>
+                                <p>A ∩ ∅ = ∅</p>
+                            </div>
+                        </div>
+
+                        <div class="laws-section">
+                            <h4>Double Complement Law</h4>
+                            <div class="law-box">
+                                <p>(A')' = A</p>
+                            </div>
+                        </div>
+
+                        <div class="laws-section">
+                            <h4>Universal and Empty Set Laws</h4>
+                            <div class="law-box">
+                                <p>U' = ∅</p>
+                                <p>∅' = U</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page 21: Real-life Examples -->
+            <div class="page" data-page="21">
+                <div class="page-content">
+                    <h2>Real-life Examples</h2>
+                    <div class="content">
+                        <div class="example-scenario">
+                            <h4>1. Social Media Analysis</h4>
+                            <p>A = {users who like Page X}</p>
+                            <p>B = {users who like Page Y}</p>
+                            <p>A ∩ B = users who like both pages</p>
+                            <p>A ∪ B = users who like at least one page</p>
+                        </div>
+
+                        <div class="example-scenario">
+                            <h4>2. Student Enrollment</h4>
+                            <p>M = {students taking Math}</p>
+                            <p>S = {students taking Science}</p>
+                            <p>M ∩ S = students taking both subjects</p>
+                            <p>M - S = students taking only Math</p>
+                        </div>
+
+                        <div class="example-scenario">
+                            <h4>3. Product Features</h4>
+                            <p>P = {products with feature A}</p>
+                            <p>Q = {products with feature B}</p>
+                            <p>P ∪ Q = products with at least one feature</p>
+                            <p>(P ∪ Q)' = products with neither feature</p>
+                        </div>
+
+                        <div class="example-scenario">
+                            <h4>4. Survey Analysis</h4>
+                            <p>C = {people who drink coffee}</p>
+                            <p>T = {people who drink tea}</p>
+                            <p>C △ T = people who drink exactly one beverage</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page 22: Set Theory in Data Science -->
+            <div class="page" data-page="22">
+                <div class="page-content">
+                    <h2>Set Theory in Data Science</h2>
+                    <div class="content">
+                        <div class="application">
+                            <h4>1. Database Operations</h4>
+                            <ul>
+                                <li><strong>JOIN:</strong> Intersection of tables</li>
+                                <li><strong>UNION:</strong> Combining datasets</li>
+                                <li><strong>EXCEPT:</strong> Set difference in SQL</li>
+                            </ul>
+                        </div>
+
+                        <div class="application">
+                            <h4>2. Machine Learning</h4>
+                            <ul>
+                                <li><strong>Feature Selection:</strong> Subset operations</li>
+                                <li><strong>Data Splitting:</strong> Disjoint training/test sets</li>
+                                <li><strong>Classification:</strong> Partitioning data into classes</li>
+                            </ul>
+                        </div>
+
+                        <div class="application">
+                            <h4>3. Data Analysis</h4>
+                            <ul>
+                                <li><strong>Customer Segmentation:</strong> Venn diagrams</li>
+                                <li><strong>A/B Testing:</strong> Comparing disjoint groups</li>
+                                <li><strong>Market Research:</strong> Set intersections for targeting</li>
+                            </ul>
+                        </div>
+
+                        <div class="application">
+                            <h4>4. Big Data</h4>
+                            <ul>
+                                <li><strong>Data Deduplication:</strong> Set union operations</li>
+                                <li><strong>Filtering:</strong> Subset creation</li>
+                                <li><strong>Data Validation:</strong> Complement sets for outliers</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page 23: Quiz 1 (Basic) -->
+            <div class="page" data-page="23">
+                <div class="page-content">
+                    <h2>Quiz 1: Basic Concepts</h2>
+                    <div class="content quiz-content">
+                        <div class="question">
+                            <h4>Question 1: What is the cardinality of set A = {1, 2, 3, 4, 5}?</h4>
+                            <div class="options">
+                                <label><input type="radio" name="q1" value="a"> a) 4</label>
+                                <label><input type="radio" name="q1" value="b"> b) 5</label>
+                                <label><input type="radio" name="q1" value="c"> c) 6</label>
+                                <label><input type="radio" name="q1" value="d"> d) 3</label>
+                            </div>
+                        </div>
+
+                        <div class="question">
+                            <h4>Question 2: If A = {1, 2, 3} and B = {3, 4, 5}, what is A ∩ B?</h4>
+                            <div class="options">
+                                <label><input type="radio" name="q2" value="a"> a) {1, 2}</label>
+                                <label><input type="radio" name="q2" value="b"> b) {3}</label>
+                                <label><input type="radio" name="q2" value="c"> c) {4, 5}</label>
+                                <label><input type="radio" name="q2" value="d"> d) {1, 2, 3, 4, 5}</label>
+                            </div>
+                        </div>
+
+                        <div class="question">
+                            <h4>Question 3: What is the power set of {a, b}?</h4>
+                            <div class="options">
+                                <label><input type="radio" name="q3" value="a"> a) {∅, {a}, {b}}</label>
+                                <label><input type="radio" name="q3" value="b"> b) {∅, {a}, {b}, {a,b}}</label>
+                                <label><input type="radio" name="q3" value="c"> c) {{a}, {b}, {a,b}}</label>
+                                <label><input type="radio" name="q3" value="d"> d) {a, b}</label>
+                            </div>
+                        </div>
+
+                        <button class="check-answers" onclick="checkQuiz1()">Check Answers</button>
+                        <div class="quiz-results" id="quiz1Results"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page 24: Quiz 2 (Advanced) -->
+            <div class="page" data-page="24">
+                <div class="page-content">
+                    <h2>Quiz 2: Advanced Concepts</h2>
+                    <div class="content quiz-content">
+                        <div class="question">
+                            <h4>Question 1: If |A| = 3 and |B| = 4, and A and B are disjoint, what is |A ∪ B|?</h4>
+                            <div class="options">
+                                <label><input type="radio" name="q4" value="a"> a) 12</label>
+                                <label><input type="radio" name="q4" value="b"> b) 7</label>
+                                <label><input type="radio" name="q4" value="c"> c) 1</label>
+                                <label><input type="radio" name="q4" value="d"> d) 0</label>
+                            </div>
+                        </div>
+
+                        <div class="question">
+                            <h4>Question 2: Which law states that (A ∪ B)' = A' ∩ B'?</h4>
+                            <div class="options">
+                                <label><input type="radio" name="q5" value="a"> a) Distributive Law</label>
+                                <label><input type="radio" name="q5" value="b"> b) De Morgan's Law</label>
+                                <label><input type="radio" name="q5" value="c"> c) Associative Law</label>
+                                <label><input type="radio" name="q5" value="d"> d) Commutative Law</label>
+                            </div>
+                        </div>
+
+                        <div class="question">
+                            <h4>Question 3: If A = {1, 2, 3} and B = {2, 3, 4}, what is A △ B?</h4>
+                            <div class="options">
+                                <label><input type="radio" name="q6" value="a"> a) {1, 4}</label>
+                                <label><input type="radio" name="q6" value="b"> b) {2, 3}</label>
+                                <label><input type="radio" name="q6" value="c"> c) {1, 2, 3, 4}</label>
+                                <label><input type="radio" name="q6" value="d"> d) ∅</label>
+                            </div>
+                        </div>
+
+                        <button class="check-answers" onclick="checkQuiz2()">Check Answers</button>
+                        <div class="quiz-results" id="quiz2Results"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page 25: Summary & Thank You -->
+            <div class="page" data-page="25">
+                <div class="page-content">
+                    <h2>Summary & Thank You</h2>
+                    <div class="content summary-content">
+                        <div class="summary-box">
+                            <h4>🎓 What We've Learned</h4>
+                            <ul>
+                                <li>Basic set concepts and notation</li>
+                                <li>Set operations (union, intersection, complement)</li>
+                                <li>Venn diagrams and visual representation</li>
+                                <li>Set properties and laws</li>
+                                <li>Real-world applications</li>
+                                <li>Data science connections</li>
+                            </ul>
+                        </div>
+
+                        <div class="key-concepts">
+                            <h4>🔑 Key Symbols to Remember</h4>
+                            <div class="symbols-grid">
+                                <div class="symbol-item">∈ - belongs to</div>
+                                <div class="symbol-item">∅ - empty set</div>
+                                <div class="symbol-item">∪ - union</div>
+                                <div class="symbol-item">∩ - intersection</div>
+                                <div class="symbol-item">⊆ - subset</div>
+                                <div class="symbol-item">' - complement</div>
+                            </div>
+                        </div>
+
+                        <div class="thank-you">
+                            <h3>🌟 Thank You for Learning!</h3>
+                            <p>You've completed the Set Theory interactive eBook. Set theory forms the foundation of modern mathematics and has countless applications in computer science, data analysis, and logical reasoning.</p>
+                            
+                            <button class="restart-btn" onclick="restartBook()">🔄 Start Again</button>
+                        </div>
+
+                        <div class="final-message">
+                            <p><em>"Mathematics is the language with which God has written the universe."</em> - Galileo Galilei</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="navigation-hint">
+            <div class="hint-left">← Previous</div>
+            <div class="hint-right">Next →</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
